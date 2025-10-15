@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esame</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                nav: '#faf7ef',
+                tree: '#393d24',
+              }
+            }
+          }
+        }
+      </script>
+
+</head>
+<body>
+    <div class="navbar bg-base-100 px-7 bg-nav " style="position: fixed;">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16" />
+              </svg>
+            </div>
+          </div>
+          <ul class="menu menu-horizontal px-1 hidden lg:flex">
+            <li><a>Shop</a></li>
+            <li>
+              <a>Our Story</a>
+            </li>
+            <li><a>Get in Touch</a></li>
+            <li><a>Gallery</a></li>
+          </ul>
+        </div>
+        <div class="navbar-center ">
+        <a class="btn btn-ghost text-xl">HALES</a>
+        </div>
+        <div class="navbar-end">
+            <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+          <span class="font-bold">0</span>
+        </div>
+      </div>
+        <main class="bg-cover bg-no-repeat min-h-screen w-full pl-10" style="background-image: url(./assets/main.jpg)">
+            <section class="pt-[263px]  w-1/2">
+                <h1 class="text-white " style="font-size: 88.728px;" >Fresh flowers for <em>any</em> budget.</h1>
+            </section>
+            <div>
+                <button class="bg-white text-black py-5 px-14">Shop Flowers</button>
+            </div>
+        </main>
+<div class="bg-tree p-8 flex gap-16">
+            <div class="w-96">
+            <img src="./assets/Frame+16.png" alt="tree" class="h-20">
+        </div>
+            <div class="text-white" style="font-size: 24px;">
+                Here at Hales, we work with a small list of carefully chosen producers, source the freshest hothouse blooms, wildflowers and seasonal greenery and display them in custom pottery and glassware. 
+            </div>
+          </div>
+<section class="min-h-screen pt-56 pl-10 flex gap-20">
+    <div class="justify-start">
+        <h1 class="" style="font-size: 88px;">Best sellers</h1>
+        <div class="w-96">
+        <p>Transform your home or office with our gorgeous best selling seasonal arrangements.</p>
+        </div>
+        <div class="pt-10">
+            <button class="bg-black text-white py-5 px-14">Shop Best Seller</button>
+        </div>
+    </div>
+    <div>
+        <div class="carousel gap-4 ">
+            <div class="carousel-item flex flex-col">
+              <img
+                src="./assets/flower1.jpg"
+                alt="Burger" class="w-72 h-64"/>
+                <p class="mt-4">Fantin Arragment</p>
+                <p>$75.00</p>
+            </div>
+            <div class="carousel-item flex flex-col">
+              <img
+                src="./assets/flower2.jpg"
+                alt="Burger"class="w-72 h-64" />
+                <p class="mt-4">Van Aelst Bouquet</p>
+                <p>$75.00</p>
+            </div>
+            <div class="carousel-item  flex flex-col">
+              <img
+                src="./assets/flower3.jpg"
+                alt="Burger"class="w-72 h-64" />
+                <p class="mt-4"><a href="/shop/p/hiroshige-arrangement" class="summary-title-link">Hiroshige Arrangement</a></p>
+                <p>$75.00</p>
+            </div>
+          </div>
+    </div>
+</section>
+
+<section class="container flex flex-col lg:flex-row p-16 bg-gray-200" style="margin-top: 4rem;">               
+    <div class="w-[55%] lg:h-auto flex items-start">
+        <img src="./assets/send.jpg" alt="" class="h-full">
+    </div>
+    <div class="lg:w-[45%] h-full flex m-auto">
+        <section class="container mx-auto flex flex-col ml-20 text-left">
+            <div>
+            <h2 class="font-bold text-black  text-left" style="font-size: 80px;">Shop Holidays & Occasions</h2>
+            </div>
+            <div class="mt-6" style="text-decoration: underline;">
+                <a href="#">Send flowers today</a>
+            </div>
+        </section>  
+    </div>
+</section>
+
+<section class="container mx-auto mt-12 flex flex-col items-center text-center">
+  <h1 class=" text-black mt-4 " style="font-size: 70px;">What we do</h1>
+  <p class="m-5">It all begins with an idea. Maybe you want to launch a business. </p>
+  <div class="m-14">
+    <div class="carousel gap-4 ">
+        <div class="carousel-item flex flex-col">
+          <img
+            src="./assets/arrangments.jpg"
+            alt="" class="w-72 h-96"/>
+            <img src="./assets/Frame+17.png" alt="" class="h-14 mt-3 w-72">
+            <p >Arragment</p>
+        </div>
+        <div class="carousel-item flex flex-col">
+          <img
+            src="./assets/gifts.jpg"
+            alt=""class="w-72 h-96" />
+            <img src="./assets/Frame+5.png" alt=""class="h-14 mt-3 w-72">
+            <p>Giftst</p>
+        </div>
+        <div class="carousel-item  flex flex-col">
+          <img
+            src="./assets/weddings.jpg"
+            alt=""class="w-72 h-96" />
+            <img src="./assets/Frame+4.png" alt=""class="h-14 mt-3 w-72">
+            <p >Weddings</p>
+        </div>
+      </div>
+</div>
+</section>
+
+<section>
+  <div class="carousel">
+    <div class="carousel-item w-1/2">
+      <img
+        src="./assets/florist.jpg"
+        alt="Burger" />
+    </div>
+    <div class="carousel-item w-1/2">
+      <img
+        src="./assets/florist2.jpg"
+        alt="Burger" />
+    </div>
+  </div>
+</section>
+
+<section class="bg-nav h-[444px] pt-10 pl-12 flex">
+  <div class="flex flex-col w-1/2">
+      <a href="#" class="underline">Shop</a>
+      <a href="#" class="underline">Our Story</a>
+      <a href="#" class="underline">Get in Touch</a>
+      <a href="#" class="underline">Gallery</a>
+
+    <div class="pt-10 flex gap-4 ">
+      <a href="#">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+      </a>
+      <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+    </div>
+  </div>
+  <div class="justify-start mx-auto ">
+      <form>
+        <p>Sign up to receive news and updates.</p>
+        <input type="text" placeholder="Email Address" class="input input-bordered w-full max-w-xs mt-4" />
+        <button class="bg-black text-white py-5 px-10 mt-4">Sing Up</button>
+      </form>
+      <div class="mt-12">
+        <p><em>Made with <a href="#" class="underline">Squarespace</a></em></p>
+      </div>
+  </div>
+</section>
+
+<section class="fixed bottom-3 right-3">
+  <a href="#">
+    <div class="flex bg-black text-white py-4 px-8 gap-8 hover:opacity-50 transition-all ">
+      <div class="m-auto">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <g clip-path="url(#clip0)">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.9874 6.33637L15.1263 7.50532L7.52321 15.1184C5.80163 16.84 3.01041 16.84 1.28884 15.1184C-0.43274 13.3969 -0.43274 10.6056 1.28884 8.88407L7.84292 2.32999L8.99188 3.50892L2.47776 10.063C1.4073 11.1445 1.41624 12.889 2.49774 13.9595C3.57925 15.03 5.32376 15.021 6.39423 13.9395L13.9874 6.33637ZM12.5886 5.01756L4.99549 12.6107L3.79657 11.4318L11.4097 3.82863C13.133 2.11127 15.9208 2.11127 17.6441 3.82863L18.2335 4.4181L17.0546 5.60703L16.4651 5.01756C15.9529 4.50016 15.255 4.20905 14.5269 4.20905C13.7988 4.20905 13.1009 4.50016 12.5886 5.01756ZM22.6895 8.88407C20.9662 7.16671 18.1785 7.16671 16.4551 8.88407L8.85201 16.4972L10.0409 17.6861L17.6341 10.083C18.7048 9.02267 20.4298 9.02267 21.5006 10.083C22.5675 11.1549 22.5675 12.8876 21.5006 13.9595L14.9865 20.4936L16.1754 21.6725L22.7295 15.1184C24.4359 13.3841 24.418 10.5964 22.6895 8.88407ZM11.3897 18.985L18.9829 11.3918L20.1818 12.5708L12.5786 20.1739C10.8553 21.8913 8.06759 21.8913 6.34427 20.1739L5.75481 19.5844L6.92375 18.3855L7.51322 18.985C8.58739 20.0465 10.3156 20.0465 11.3897 18.985Z" fill="white"/>
+      </g>
+      <defs>
+      <clipPath id="clip0">
+      <rect width="24" height="24" fill="white"/>
+      </clipPath>
+      </defs>
+      </svg>
+    </div>
+      <div>
+    Create A Site Like This
+    <p class="text-gray-400 ">Free trial. Istant acces</p>
+  </div>
+  </div>
+</a>
+</section>
+</body>
+</html>
